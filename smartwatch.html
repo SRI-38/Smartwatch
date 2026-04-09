@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SmartWatch Store</title>
+    <link rel="stylesheet" href="smartwatch.css">
+</head>
+<body>
+
+    <header>
+        <h1>SmartWatch Store</h1>
+        <button id="themeBtn">🌙</button>
+    </header>
+
+    <section class="hero">
+        <h2>Next Gen Smart Watches</h2>
+        <p>Track your fitness, stay connected, and look stylish.</p>
+        <button onclick="scrollToProducts()">Explore</button>
+    </section>
+
+    <section id="products" class="products">
+        <h2>Our Collection</h2>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="">
+            <h3>FitPro X</h3>
+            <p>₹4,999</p>
+            <button onclick="addToCart('FitPro X')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="">
+            <h3>Watch Elite</h3>
+            <p>₹7,999</p>
+            <button onclick="addToCart('Watch Elite')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="">
+            <h3>Active Band</h3>
+            <p>₹2,999</p>
+            <button onclick="addToCart('Active Band')">Add to Cart</button>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 SmartWatch Store</p>
+    </footer>
+
+    <script src="smartwatch.js"></script>
+</body>
+</html>
